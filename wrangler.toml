@@ -1,3 +1,12 @@
 name = "sveltia-cms-auth"
 main = "src/index.js"
 compatibility_date = "2026-11-11"
+
+[vars]
+GITHUB_CLIENT_ID = "Iv23ct31d8mP684Cy3VB"
+ALLOWED_DOMAINS = "blog.kymistudio.tw"
+
+
+
+
+
